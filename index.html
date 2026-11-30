@@ -144,6 +144,25 @@
       border: 1px solid var(--line);
       border-radius: 14px;
     }
+    .entry-list { display: grid; gap: 16px; }
+    .entry {
+      padding: 26px 28px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+    .entry-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 4px;
+    }
+    .entry h3 { margin: 0; font-size: 1.14rem; line-height: 1.4; }
+    .entry-date { flex: 0 0 auto; color: var(--muted); font-size: .9rem; }
+    .entry-role { margin: 0 0 12px; color: var(--green); font-weight: 650; }
+    .entry ul { margin: 0; padding-left: 20px; color: #46554d; }
+    .entry li + li { margin-top: 7px; }
     .placeholder-mark {
       display: grid;
       width: 48px;
@@ -212,9 +231,40 @@
           </div>
           <p class="section-note">Professional and leadership experience</p>
         </div>
-        <div class="placeholder">
-          <span class="placeholder-mark" aria-hidden="true">+</span>
-          <p>Experience details will be added here.</p>
+        <div class="entry-list">
+          <article class="entry">
+            <div class="entry-top"><h3>Seeking Alpha Mu Investment Fund</h3><span class="entry-date">May 2026 - Present</span></div>
+            <p class="entry-role">Investment Fund Analyst · College Park, Maryland</p>
+            <ul>
+              <li>Analyze public companies and industry trends to develop investment recommendations for an $8K student-managed portfolio, evaluating financial performance, growth catalysts, and potential risks.</li>
+              <li>Research company financials, earnings reports, industry trends, and macroeconomic factors; synthesize findings into investment pitches for fellow analysts and fund leadership.</li>
+            </ul>
+          </article>
+          <article class="entry">
+            <div class="entry-top"><h3>Phi Chi Theta - Professional Business Fraternity</h3><span class="entry-date">May 2026 - Present</span></div>
+            <p class="entry-role">Sports Chair · College Park, Maryland</p>
+            <ul>
+              <li>Direct 10 teams for more than 100 active members, managing registrations, game schedules, and rosters.</li>
+              <li>Coordinate athletic events by securing venues, organizing teams, and working with the executive board on budgets.</li>
+            </ul>
+          </article>
+          <article class="entry">
+            <div class="entry-top"><h3>Interfraternity Case Competition</h3><span class="entry-date">September 2026 - Present</span></div>
+            <p class="entry-role">Mentor · College Park, Maryland</p>
+            <ul>
+              <li>Mentor students analyzing food assistance program data to identify service gaps and develop data-driven recommendations.</li>
+              <li>Guide students in turning findings into actionable recommendations and clear presentations to improve access to food assistance services.</li>
+            </ul>
+          </article>
+          <article class="entry">
+            <div class="entry-top"><h3>Station 5 Grille</h3><span class="entry-date">February 2022 - August 2025</span></div>
+            <p class="entry-role">Waiter · Natick, Massachusetts</p>
+            <ul>
+              <li>Trained and mentored seven employees in customer service and workplace technology, helping improve service efficiency.</li>
+              <li>Built strong relationships with more than 20 customers and coworkers and was invited to return for five consecutive years.</li>
+              <li>Managed more than $1,000 in daily cash transactions, tracking sales and reconciling amounts owed at the end of each shift.</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
@@ -228,9 +278,23 @@
           </div>
           <p class="section-note">Selected academic and personal projects</p>
         </div>
-        <div class="placeholder">
-          <span class="placeholder-mark" aria-hidden="true">+</span>
-          <p>Project details will be added here.</p>
+                <div class="entry-list">
+          <article class="entry">
+            <div class="entry-top"><h3>Global Energy Usage Dashboard</h3><span class="entry-date">April 2026</span></div>
+            <p class="entry-role">Analyst · Tableau, Excel</p>
+            <ul>
+              <li>Built an interactive Tableau dashboard from Excel datasets on energy consumption around the world, using maps, charts, filters, and visualizations to make global trends easier to explore.</li>
+              <li>Compared energy use across countries and regions to identify patterns and communicate findings.</li>
+            </ul>
+          </article>
+          <article class="entry">
+            <div class="entry-top"><h3>Generative AI &amp; Workflow Automation</h3><span class="entry-date">April 2026</span></div>
+            <p class="entry-role">Developer · COSTAR, LLMs, n8n</p>
+            <ul>
+              <li>Designed and refined business-focused prompts using the COSTAR framework, comparing response quality across four leading large language models.</li>
+              <li>Built an n8n AI workflow with an orchestration agent and two specialized sub-agents, integrating memory, tools, and prompts to automate tasks.</li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
